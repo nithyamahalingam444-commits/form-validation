@@ -1,5 +1,4 @@
 
-
 .bg-video {
     position: fixed;
     top: 0;
@@ -18,7 +17,7 @@
             width: 450px;
             margin: 36px auto;
             background: white;
-            padding: 25px;
+            padding: 10px;
             border-radius: 10px;
             box-shadow: 0 0 5px;
             background-color: rgba(209, 218, 223, 0.726);
@@ -31,21 +30,27 @@
         label{
             font-size: x-large ;
             font-weight: bold;
-            margin-top: 10px;
+             margin-top: 10px;
             display: block;
         }
+        .main2{
+            font-size:x-large
+            
+        }
+        select{
+            font-size: large;
+        }
+
         input{
             font-size: x-large;
-            width: 100%;
-            padding: 10px;
-            margin-top: 15px;
+            width: 400px;
             border-radius: 5px;
             border: 1px solid #ccc;
         }
         button{
+            margin-top: 15px;
             width: 100%;
             padding: 10px;
-            margin-top: 15px;
             color: rgb(0, 0, 0);
             border: none;
             border-radius: 5px;

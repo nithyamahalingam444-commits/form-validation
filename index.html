@@ -32,14 +32,17 @@
 
         <label>Re-enter Password:</label><br>
         <input type="password" id="pass2" required><br>
-
-        <label>Gender:</label><br>
-        <input type="radio" name="sex" value="Male"> Male<br>
-        <input type="radio" name="sex" value="Female"> Female<br>
-        <input type="radio" name="sex" value="Others"> Others<br><br>
+        
+        <label>Gender</label>
+        <select name="gender" required>
+            <option value="">select</option>
+            <option value="Female">Female</option>
+            <option value="male">Male</option>
+            <option value="others">Others</option>
+        </select>
 
         <button type="submit">Submit</button>
-
+     
     </form>
 </div>
 </body>

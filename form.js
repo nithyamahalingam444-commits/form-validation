@@ -14,7 +14,7 @@ function handle(event){
         alert("Enter full name");
         return;
     }
-    if(first.length < 3 || last.length < 3){
+    if(first.length < 3 ){
         alert("Name must be at least 3 characters");
         return;
     }
@@ -35,9 +35,7 @@ function handle(event){
         alert("Password must contain at least one special character (@,#,$,*,%)");
         return;
     }
-    if(!gender){
-        alert("Select your gender");
-        return;
-    }
+    
+    
     alert("Form Submitted Successfully!");
 }
